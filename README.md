@@ -36,6 +36,12 @@ Before you try the other sites, give this one a go—you’ll thank yourself tom
 
 ---
 
+## Creative websites
+
+- [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into Hotel Lobby-style duo videos for friends, couples and pets; paid generation with a limited trial.
+
+---
+
 ## 🤝 Contribute Your Own Finds  
 
 Found another awesome site? Open a **pull request** and share it here.  
