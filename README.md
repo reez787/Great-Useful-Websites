@@ -11,6 +11,7 @@ Welcome to **Awesome Useful Websites** – a collection of cool and super useful
 - **Travel Utilities** → Flight finders, live weather trackers, and timezone calculators.  
 - **Health & Lifestyle** → Food databases, air quality checkers, and recipe guides.  
 - **Entertainment** → Music mixers, anime trackers, and creative streaming sites.  
+  - [Eat the Earth Guide](https://www.eattheearthguide.fyi/) - Independent English/Chinese companion for @jakey's Eat the Earth on Patch, with a free 15-utensil calorie calculator and a 20-flavor checklist saved in the browser.
 - **Tech & Dev Tools** →  
   - Web Dev: HTML, CSS, JavaScript playgrounds  
   - Software Engg: Git, IDEs, AI & ML tools  
